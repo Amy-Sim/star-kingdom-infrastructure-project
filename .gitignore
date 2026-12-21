@@ -14,3 +14,7 @@ catboost_info/
 # Generated simulation outputs
 /results/master_pipeline/submissions/
 /results/master_pipeline/*.csv
+
+# Original course-provided datasets
+/data/pipes.csv
+/data/train.csv
