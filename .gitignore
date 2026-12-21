@@ -1,4 +1,16 @@
+# Python environment
 .venv/
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
+
+# Operating system
 .DS_Store
+Thumbs.db
+
+# CatBoost training logs
+catboost_info/
+
+# Generated simulation outputs
+/results/master_pipeline/submissions/
+/results/master_pipeline/*.csv
